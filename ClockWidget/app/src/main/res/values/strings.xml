@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Clock Widget</string>
+    <string name="widget_name">Reloj 24h</string>
+</resources>
